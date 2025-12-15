@@ -1,0 +1,126 @@
+*{
+    box-sizing: border-box;
+
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-image: url(a-black-and-white-image-of-a-pattern-of-triangles-on-a-transparent-background-png.png);
+    display:flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+
+}
+
+body::before{
+    content: "";
+    position:absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0,0.250);
+    z-index: -1;
+    opacity: 5;
+}
+.container{
+    border-radius: 5%;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.9);
+    overflow: hidden;
+    max-width: 100%;
+    width: 350px;
+}
+
+.header{
+    background-color: rgba(26, 26, 24);
+    color: rgb(240, 240, 240);
+    border-radius: 2%;
+    padding: 8px;
+    margin: auto;
+    text-align: center;
+}
+
+.form{
+    background-color: rgb(240, 240, 240);
+    padding:4px;
+}
+
+.form-father{
+    display: flex;
+    flex-direction: column;
+    margin:26px 15px;
+    position: relative;
+
+}
+
+.form-father input{
+border: 2px solid rgba(0, 0, 0, 0.3);
+border-radius: 3px;
+font-size: 14px;
+padding: 9px;
+}
+
+.form-father input:focus{
+    background-color: rgba(26, 26, 24,0.1);
+}
+
+
+.form-father.success input{
+    border-color: rgb(0, 175, 0);
+}
+
+.form-father.error input{
+    border-color: red;
+}
+
+.form-father i{
+    position: absolute;
+    top: 30px;
+    right: 5px;
+    visibility: hidden;
+}
+
+.form-father.success i.fa-square-check{
+    color: rgb(0, 175, 0);
+    visibility: visible;
+}
+
+.form-father.error i.fa-circle-exclamation{
+    color: red;
+    visibility: visible;
+}
+
+.form-father small{
+    color: red;
+    position: absolute;
+    left: 0;
+    bottom: -16px;
+    visibility: hidden;
+}
+
+.form-father.error small{
+    color: red;
+    visibility: visible;
+}
+button{
+    cursor: pointer;
+    padding: 8px;
+    border: none;
+    color: rgb(240, 240, 240);
+    background-color:rgba(26, 26, 24);
+    text-align: center;
+    width: 91%;
+    margin-left: 14px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    box-shadow: 5px 5px 10px rgb(0,0,0,0.3);
+}
+
+button:focus{
+    color: rgb(240, 240, 240);
+    background-color:rgba(26, 26, 24);
+    cursor: pointer;
+}
+
+
